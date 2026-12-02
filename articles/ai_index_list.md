@@ -15,6 +15,8 @@ AIについて考えたり使った感想なんかを書き綴る記事群です
    [TripCraft](https://tripcraft.fun) - 旅行計画を楽しもう
 1. [麻雀アプリで掴んだ、AIに同じキャラを描かせる3つのコツ](https://zenn.dev/sway/articles/ai_product_mahjo)
    [Mahjo](https://mahjo.academy/) - 麻雀の役と点数を学ぶ
+1. [20年使っているキーカスタマイズソフトが手放せないので、作り直している](https://zenn.dev/sway/articles/ai_product_newmayu)
+   [newmayu](https://github.com/sway11466/newmayu) - 窓使いの憂鬱と互換のキーカスタマイズソフト
 
 
 ## AI開発考察
