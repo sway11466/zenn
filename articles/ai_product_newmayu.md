@@ -3,10 +3,10 @@ title: "20年使っているキーカスタマイズソフトが手放せない�
 emoji: "⌨️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["windows", "rust", "keyboard", "autohotkey", "個人開発"]
-published: false
+published: true
 ---
 AIについて考えたり使った感想なんかを書き綴る記事群です。
-[記事の一覧](https://zenn.dev/sway/articles/ai_index_list)
+[AI記事の一覧](https://zenn.dev/sway/articles/ai_index_list)
 
 
 20年以上使っていて、手放せないツールがあります。
